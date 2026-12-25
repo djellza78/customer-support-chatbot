@@ -1,13 +1,29 @@
 # Customer Support Chatbot
 
-A small customer-support chat interface built with React, TypeScript, Vite, and Tailwind CSS. It responds using a local set of FAQ questions and answers.
+A lightweight customer support chat demo that helps users find answers to common questions through a simple conversational interface. Built with React, TypeScript, Vite, and Tailwind CSS.
+
+## What it demonstrates
+
+- A chat interface for submitting questions and displaying answers
+- Local keyword matching against a prepared FAQ set
+- A front-end support flow for topics such as payments, accounts, deliveries, and returns
+
+## How it works
+
+The app compares a submitted question with its local FAQ content and displays a matching response. It runs entirely as a front-end demo: it does not call an AI model or connect to a live support service.
 
 ## Run locally
 
-1. Install Node.js.
-2. Run `npm install`.
-3. Run `npm run dev` and open the local URL shown in the terminal.
+**Requirements:** Node.js and npm
 
-## Notes
+1. Clone this repository.
+2. In the project folder, run `npm install`.
+3. Start the development server with `npm run dev`.
+4. Open the local URL printed in the terminal.
 
-This demo uses local keyword matching. It does not connect to an AI model or a live customer-support service.
+## Built with
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
