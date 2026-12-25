@@ -1,4 +1,4 @@
-# Customer Support Chatbot
+# AI-Powered Customer Support Chatbot
 
 A lightweight customer support chat demo that helps users find answers to common questions through a simple conversational interface. Built with React, TypeScript, Vite, and Tailwind CSS.
 
