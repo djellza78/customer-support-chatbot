@@ -1,16 +1,12 @@
 # AI-Powered Customer Support Chatbot
 
-A lightweight customer support chat demo that helps users find answers to common questions through a simple conversational interface. Built with React, TypeScript, Vite, and Tailwind CSS.
+A customer support chat interface built with React, TypeScript, Vite, and Tailwind CSS.
 
-## What it demonstrates
+## Current implementation
 
-- A chat interface for submitting questions and displaying answers
-- Local keyword matching against a prepared FAQ set
-- A front-end support flow for topics such as payments, accounts, deliveries, and returns
-
-## How it works
-
-The app compares a submitted question with its local FAQ content and displays a matching response. It runs entirely as a front-end demo: it does not call an AI model or connect to a live support service.
+- Stores prepared support questions and answers in a local FAQ dataset.
+- Compares each message with the FAQ questions using case-insensitive substring matching and displays the first match.
+- The currently published code does not call Gemini, Hugging Face, or another AI model/API. The project title is retained from the original repository.
 
 ## Run locally
 
@@ -27,3 +23,4 @@ The app compares a submitted question with its local FAQ content and displays a 
 - TypeScript
 - Vite
 - Tailwind CSS
+- Lucide React
